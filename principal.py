@@ -1,4 +1,6 @@
 import os
+from saludo import saludar
+from despedida import despedida
 
 def limpiar():
     os.system("cls")
@@ -15,11 +17,11 @@ def menu ():
         match opcion:
             case 1:
                 limpiar()
-                print("hola")
+                saludar()
                 input("presione enter para continuar")
             case 2:
                 limpiar()
-                print("adios")
+                despedida()
                 input("presione enter para continuar")
             case 3:
                 limpiar()
@@ -30,7 +32,8 @@ def menu ():
                 print("opcion no valida")
                 input("presione enter para continuar")
         
-menu()
-print("el programa ha finalizado")
 
 
+if __name__ == "__main__":
+    menu()
+    print("el programa ha finalizado")
